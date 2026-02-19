@@ -1,0 +1,19 @@
+.lifecycle-nav {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.lifecycle-btn {
+  padding: 8px 12px;
+  border: 1px solid var(--muted, #ccc);
+  background: transparent;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.lifecycle-btn.active {
+  background: var(--accent, #2d8cf0);
+  color: white;
+  border-color: var(--accent, #2d8cf0);
+}

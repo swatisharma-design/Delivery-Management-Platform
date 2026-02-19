@@ -1,0 +1,9 @@
+{
+  "issues": [
+    {"id": "1", "key": "AD-1", "type": "Epic", "summary": "Payments integration", "status": "In Progress", "assignee": "alice", "fixVersion": "5.2", "labels": ["initiative"], "created": "2026-01-01T10:00:00Z", "updated": "2026-02-10T10:00:00Z", "story_points": 0, "epic": "Payments"},
+    {"id": "2", "key": "AD-10", "type": "Story", "summary": "Integrate payment API", "status": "In Progress", "assignee": "bob", "fixVersion": "5.2", "labels": [], "created": "2026-01-15T10:00:00Z", "updated": "2026-02-12T10:00:00Z", "story_points": 8, "epic": "Payments"},
+    {"id": "3", "key": "AD-11", "type": "Story", "summary": "Payment UI changes", "status": "Done", "assignee": "carol", "fixVersion": "5.2", "labels": [], "created": "2026-01-20T10:00:00Z", "updated": "2026-02-15T10:00:00Z", "story_points": 5, "epic": "Payments"},
+    {"id": "4", "key": "AD-795", "type": "Task", "summary": "Auth token renewal", "status": "Blocked", "assignee": "david", "fixVersion": "5.2", "labels": ["blocker"], "created": "2026-02-01T10:00:00Z", "updated": "2026-02-14T10:00:00Z", "story_points": 3, "epic": "Payments", "links": ["AD-10"]},
+    {"id": "5", "key": "AD-200", "type": "Bug", "summary": "Payment retry failure", "status": "Open", "assignee": "erin", "fixVersion": "5.2", "labels": ["bug"], "created": "2026-01-25T10:00:00Z", "updated": "2026-02-14T10:00:00Z", "story_points": 0, "epic": "Payments"}
+  ]
+}

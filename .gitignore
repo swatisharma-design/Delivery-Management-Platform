@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+.venv/
+outputs/
+*.pkl
+.env
+.env.local

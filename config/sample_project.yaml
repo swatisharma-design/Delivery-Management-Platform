@@ -1,0 +1,13 @@
+project_space:
+  name: Release-5.2
+  jira_project: AD
+  sprint: current
+  risk_rules:
+    blocker_days: 3
+    test_coverage_min: 80
+
+# Optional: Jira connection (preferred: set API token via env var JIRA_API_TOKEN)
+jira:
+  base_url: "https://your-company.atlassian.net"  # replace with your Jira base URL
+  username: "your.email@example.com"            # optional; can also use env var JIRA_USER
+  # api_token: "<paste-token-here>"             # not recommended; prefer env var JIRA_API_TOKEN

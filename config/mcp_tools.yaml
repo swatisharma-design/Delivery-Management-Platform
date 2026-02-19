@@ -1,0 +1,45 @@
+get_jira_release_metrics:
+  description: "Fetch release metrics from Jira and compute delivery metrics"
+  inputs:
+    - name: config_path
+      type: string
+      description: Path to YAML config (default config/sample_project.yaml)
+  outputs:
+    type: object
+    description: metrics object
+
+generate_dashboard:
+  description: "Generate PPTX dashboard for a release or dataset"
+  inputs:
+    - name: data
+      type: string
+      description: '"jira" for live, or a path to sample data'
+    - name: out_dir
+      type: string
+  outputs:
+    type: object
+    description: {pptx: path}
+
+detect_blockers:
+  description: "Scan issues and return blockers with aging and risk score"
+  inputs:
+    - name: config_path
+      type: string
+  outputs:
+    type: object
+    description: {blockers: list, risk_score: int}
+
+run_poc_full:
+  description: "Run full POC pipeline and produce configured outputs"
+  inputs:
+    - name: config_path
+      type: string
+    - name: data
+      type: string
+    - name: out_dir
+      type: string
+    - name: outputs
+      type: object
+  outputs:
+    type: object
+    description: result object with file paths

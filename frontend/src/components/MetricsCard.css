@@ -1,0 +1,87 @@
+.metric-card {
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.metric-label {
+  font-size: 12px;
+  color: #718096;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.metric-value {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Type-specific colors */
+.metric-success {
+  border-color: #9ae6b4;
+  background: #f0fff4;
+}
+
+.metric-success .metric-value {
+  color: #22543d;
+}
+
+.metric-warning {
+  border-color: #fbd38d;
+  background: #fffff0;
+}
+
+.metric-warning .metric-value {
+  color: #7c2d12;
+}
+
+.metric-danger {
+  border-color: #fc8181;
+  background: #fff5f5;
+}
+
+.metric-danger .metric-value {
+  color: #742a2a;
+}
+
+.metric-info {
+  border-color: #90cdf4;
+  background: #ebf8ff;
+}
+
+.metric-info .metric-value {
+  color: #2c5282;
+}
+
+.metric-default {
+  border-color: #cbd5e0;
+}
+
+.metric-default .metric-value {
+  color: #2d3748;
+}
+
+@media (max-width: 768px) {
+  .metric-card {
+    padding: 15px;
+  }
+
+  .metric-value {
+    font-size: 22px;
+  }
+
+  .metric-label {
+    font-size: 11px;
+  }
+}
