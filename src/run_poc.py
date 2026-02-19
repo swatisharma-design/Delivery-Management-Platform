@@ -1,4 +1,9 @@
-from poc_core import run_poc
+try:
+    # Prefer relative import when running as a module (python -m src.run_poc)
+    from .poc_core import run_poc
+except Exception:
+    # Fallback when running as a script from the `src` directory (python run_poc.py)
+    from poc_core import run_poc
 import argparse
 
 def main():
